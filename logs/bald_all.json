@@ -1,0 +1,170 @@
+[
+    {
+        "timestamp": "2025-12-17T10:49:05.456060",
+        "round": 1,
+        "training_sample_size": 20,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.002037195023149252,
+        "train_accuracy": 100.0,
+        "val_loss": 4.140411774317424,
+        "val_accuracy": 46.43333435058594,
+        "test_loss": 4.138313508033752,
+        "test_accuracy": 46.95000076293945,
+        "noise": "all",
+        "num_noised": {
+            "random": 2,
+            "overlay_images": 3,
+            "augmentation": 5
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:49:33.514370",
+        "round": 2,
+        "training_sample_size": 30,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.06619975715875626,
+        "train_accuracy": 96.66666412353516,
+        "val_loss": 3.37758469581604,
+        "val_accuracy": 49.93333435058594,
+        "test_loss": 3.459144711494446,
+        "test_accuracy": 50.560001373291016,
+        "noise": "all",
+        "num_noised": {
+            "random": 6,
+            "overlay_images": 6,
+            "augmentation": 8
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:50:02.172451",
+        "round": 3,
+        "training_sample_size": 40,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.3161826729774475,
+        "train_accuracy": 87.5,
+        "val_loss": 5.178145249684651,
+        "val_accuracy": 46.06666564941406,
+        "test_loss": 5.223604154586792,
+        "test_accuracy": 45.95000076293945,
+        "noise": "all",
+        "num_noised": {
+            "random": 12,
+            "overlay_images": 10,
+            "augmentation": 8
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:50:30.337542",
+        "round": 4,
+        "training_sample_size": 50,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.4519915282726288,
+        "train_accuracy": 86.0,
+        "val_loss": 5.442515055338542,
+        "val_accuracy": 47.099998474121094,
+        "test_loss": 5.48211932182312,
+        "test_accuracy": 47.45000076293945,
+        "noise": "all",
+        "num_noised": {
+            "random": 15,
+            "overlay_images": 15,
+            "augmentation": 10
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:50:58.418353",
+        "round": 5,
+        "training_sample_size": 60,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.5318097472190857,
+        "train_accuracy": 80.0,
+        "val_loss": 5.18056599299113,
+        "val_accuracy": 43.11666488647461,
+        "test_loss": 5.167828464508057,
+        "test_accuracy": 42.540000915527344,
+        "noise": "all",
+        "num_noised": {
+            "random": 18,
+            "overlay_images": 18,
+            "augmentation": 14
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:51:27.053095",
+        "round": 6,
+        "training_sample_size": 70,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.8756668192999704,
+        "train_accuracy": 68.57142639160156,
+        "val_loss": 3.567227085431417,
+        "val_accuracy": 46.233333587646484,
+        "test_loss": 3.5569848299026487,
+        "test_accuracy": 47.0099983215332,
+        "noise": "all",
+        "num_noised": {
+            "random": 23,
+            "overlay_images": 19,
+            "augmentation": 18
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:51:55.873312",
+        "round": 7,
+        "training_sample_size": 80,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.6560755252838135,
+        "train_accuracy": 77.5,
+        "val_loss": 6.04412857691447,
+        "val_accuracy": 42.03333282470703,
+        "test_loss": 6.241099452972412,
+        "test_accuracy": 41.13999938964844,
+        "noise": "all",
+        "num_noised": {
+            "random": 27,
+            "overlay_images": 22,
+            "augmentation": 21
+        }
+    },
+    {
+        "timestamp": "2025-12-17T10:52:24.914585",
+        "round": 8,
+        "training_sample_size": 90,
+        "added_samples": 10,
+        "acquisition_function": "bald",
+        "stochastic": false,
+        "dropout_iterations": 50,
+        "train_loss": 0.6854051325056288,
+        "train_accuracy": 75.55555725097656,
+        "val_loss": 6.287713050842285,
+        "val_accuracy": 43.516666412353516,
+        "test_loss": 6.47792501449585,
+        "test_accuracy": 42.630001068115234,
+        "noise": "all",
+        "num_noised": {
+            "random": 30,
+            "overlay_images": 25,
+            "augmentation": 25
+        }
+    }
+]
